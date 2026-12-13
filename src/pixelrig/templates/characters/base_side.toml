@@ -1,0 +1,16 @@
+[character]
+name = "base_side"
+rig = "humanoid_side"
+view_of = "base"
+
+[parts]
+hips = "hips_side"
+torso = "torso_side"
+head = "head_side"
+arm_front = "arm"
+forearm_front = "forearm"
+weapon = "sword_side"
+arm_back = "arm"
+forearm_back = "forearm"
+leg_front = "leg_side"
+leg_back = "leg_side"

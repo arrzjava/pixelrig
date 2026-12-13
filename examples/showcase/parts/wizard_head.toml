@@ -1,0 +1,30 @@
+# Old face, bushy brows and a beard that hangs over the robe.
+[part]
+name = "wizard_head"
+size = [12, 15]
+pivot = [6, 10]
+
+[legend]
+S = "skin"
+W = "white"
+K = "black"
+E = "eye"
+
+[shape]
+grid = [
+  "..SSSSSSSS..",
+  ".SSSSSSSSSS.",
+  "WSSSSSSSSSSW",
+  "WWWWSSSSWWWW",
+  "WSEESSSSEESW",
+  "WSSSSSSSSSSW",
+  "WWSSSSSSSSWW",
+  "WWWWWSSWWWWW",
+  "WWWWWWWWWWWW",
+  ".WWWKKKKWWW.",
+  ".WWWWWWWWWW.",
+  "..WWWWWWWW..",
+  "...WWWWWW...",
+  "....WWWW....",
+  ".....WW.....",
+]

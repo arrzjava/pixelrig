@@ -1,0 +1,98 @@
+# Warnings accepted in this project. Only warnings can be accepted, never errors.
+# Each entry names check and part; character, animation, frame and pixel narrow it down.
+
+[[accept]]
+check = "outline"
+character = "hero_left"
+animation = "walk_side"
+frame = 3
+part = "leg_back"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "hero_left"
+animation = "walk_side"
+frame = 4
+part = "leg_back"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "size"
+character = "hero_left"
+animation = "attack_side"
+frame = 4
+part = "weapon"
+reason = "the slash trail replaces the weapon on this frame"
+
+[[accept]]
+check = "outline"
+character = "hero_left"
+animation = "attack_side"
+frame = 1
+part = "weapon"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "hero_left"
+animation = "attack_side"
+frame = 2
+part = "head"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "hero_left"
+animation = "attack_side"
+frame = 3
+part = "head"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "hero_side"
+animation = "walk_side"
+frame = 3
+part = "leg_front"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "hero_side"
+animation = "walk_side"
+frame = 4
+part = "leg_front"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "size"
+character = "hero_side"
+animation = "attack_side"
+frame = 4
+part = "weapon"
+reason = "the slash trail replaces the weapon on this frame"
+
+[[accept]]
+check = "outline"
+character = "hero_side"
+animation = "attack_side"
+frame = 1
+part = "head"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "hero_side"
+animation = "attack_side"
+frame = 2
+part = "weapon"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "hero_side"
+animation = "attack_side"
+frame = 3
+part = "weapon"
+reason = "doubled corner on a rotated part"

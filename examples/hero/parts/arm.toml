@@ -1,0 +1,18 @@
+# Arm (sleeve): row 0 goes 1 pixel above the pivot and rounds the shoulder.
+[part]
+name = "arm"
+size = [3, 6]
+pivot = [1, 1]                  # shoulder
+
+[legend]
+C = "cloth"
+
+[shape]
+grid = [
+  ".C.",
+  "CCC",
+  "CCC",
+  "CCC",
+  "CCC",
+  "CCC",
+]

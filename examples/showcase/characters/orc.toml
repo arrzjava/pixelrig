@@ -1,0 +1,17 @@
+# Topknot, tusks, iron pauldrons and a double axe.
+[character]
+name = "orc"
+rig = "biped"
+
+[parts]
+hips = "orc_hips"
+torso = "orc_torso"
+head = "orc_head"
+arm_r = "orc_arm"
+forearm_r = "orc_forearm"
+arm_l = "orc_arm"
+forearm_l = "orc_forearm"
+leg_r = "orc_leg"
+leg_l = "orc_leg"
+crest = "orc_topknot"
+weapon = "axe"

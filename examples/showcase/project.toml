@@ -1,0 +1,24 @@
+[project]
+name = "Showcase"
+base_size = [48, 48]
+
+[style]
+outline = "selective"
+light = "top-left"
+preview_scale = 6
+
+[palette]                       # ramps: [shadow, base, light]
+skin    = ["#a8624a", "#d9906a", "#f2c09b"]
+green   = ["#3f5c33", "#628a45", "#8fb35c"]
+steel   = ["#4d5666", "#8690a2", "#c9d1dc"]
+iron    = ["#33333d", "#52525f", "#7b7b8a"]
+gold    = { ramp = ["#96671f", "#d9a02f", "#f6d56b"], detail = true }
+red     = ["#6e1f2a", "#a93039", "#d5564c"]
+purple  = ["#352358", "#56397f", "#7d5aa8"]
+white   = { ramp = ["#9a9aaf", "#cfcfdc", "#f4f4f8"], casts_shadow = true }
+black   = { ramp = ["#191620", "#2b2733", "#46404f"], casts_shadow = true }
+leather = ["#3a2418", "#5d3c26", "#87603e"]
+wood    = ["#4a3020", "#735032", "#9c7448"]
+eye     = { ramp = ["#14101a", "#14101a", "#14101a"], detail = true }
+glow    = { ramp = ["#2f9fbf", "#63d8e8", "#d4fbff"], detail = true }
+ivory   = { ramp = ["#b5a98a", "#ddd2b0", "#f7f0d8"], detail = true }

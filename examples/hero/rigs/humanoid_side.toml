@@ -1,0 +1,64 @@
+# Side-view skeleton, facing right. _front is the side near the camera; _back is the
+# far one, with negative z (one tone darker). Positive angle = clockwise: it swings what
+# points down towards the back; negative swings it forward.
+
+[[bone]]
+name = "hips"
+parent = ""
+position = [15, 22]
+z = 2
+
+[[bone]]
+name = "torso"
+parent = "hips"
+position = [0, -1]
+z = 3
+
+[[bone]]
+name = "head"
+parent = "torso"
+position = [0, -8]
+z = 4
+inherits_rotation = false
+
+[[bone]]
+name = "arm_front"
+parent = "torso"
+position = [0, -6]
+z = 7
+
+[[bone]]
+name = "forearm_front"
+parent = "arm_front"
+position = [0, 4]
+z = 6
+
+[[bone]]
+name = "weapon"
+parent = "forearm_front"
+position = [0, 3]
+z = 5
+
+[[bone]]
+name = "arm_back"
+parent = "torso"
+position = [1, -6]
+z = -1
+
+[[bone]]
+name = "forearm_back"
+parent = "arm_back"
+position = [0, 4]
+z = -2
+
+[[bone]]
+name = "leg_front"
+parent = "hips"
+position = [0, 1]
+z = 1
+
+[[bone]]
+name = "leg_back"
+parent = "hips"
+position = [1, 1]
+z = -3

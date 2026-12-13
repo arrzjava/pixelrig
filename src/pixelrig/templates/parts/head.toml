@@ -1,0 +1,23 @@
+[part]
+name = "head"
+size = [10, 10]
+pivot = [5, 9]                  # neck
+
+[legend]
+S = "skin"
+H = "hair"
+E = "eye"
+
+[shape]
+grid = [
+  "..HHHHHH..",
+  ".HHHHHHHH.",
+  "HHHHHHHHHH",
+  "HHSSSSSSHH",
+  "HSSSSSSSSH",
+  "HSSESSESSH",
+  ".SSSSSSSS.",
+  ".SSSSSSSS.",
+  "..SSSSSS..",
+  "...SSSS...",
+]

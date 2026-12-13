@@ -1,0 +1,62 @@
+# Cosmetic doubled corners where the sleeve cuff meets the robe.
+
+[[accept]]
+check = "outline"
+character = "wizard"
+part = "forearm_r"
+reason = "doubled corner at the cuff"
+
+[[accept]]
+check = "outline"
+character = "wizard"
+part = "torso"
+reason = "doubled corner at the cuff"
+
+[[accept]]
+check = "orphans"
+character = "orc"
+animation = "attack"
+part = "arm_r"
+reason = "small armor highlights split by the rotation"
+
+[[accept]]
+check = "orphans"
+character = "orc"
+animation = "attack"
+part = "forearm_r"
+reason = "small armor highlights split by the rotation"
+
+[[accept]]
+check = "orphans"
+character = "orc"
+animation = "attack"
+part = "head"
+reason = "small armor highlights split by the rotation"
+
+[[accept]]
+check = "outline"
+character = "orc"
+animation = "attack"
+part = "head"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "orc"
+animation = "attack"
+part = "weapon"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "wizard"
+animation = "attack"
+part = "crest"
+reason = "doubled corner on a rotated part"
+
+[[accept]]
+check = "outline"
+character = "wizard"
+animation = "attack"
+part = "head"
+reason = "doubled corner on a rotated part"

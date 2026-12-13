@@ -1,0 +1,18 @@
+[part]
+name = "knight_hips"
+size = [12, 5]
+pivot = [6, 1]
+
+[legend]
+T = "steel"
+Y = "gold"
+R = "red"
+
+[shape]
+grid = [
+  "TTTRRRRRRTTT",
+  "TTTRRRRRRTTT",
+  "TT.RRRRRR.TT",
+  "...RRYYRR...",
+  "....RRRR....",
+]

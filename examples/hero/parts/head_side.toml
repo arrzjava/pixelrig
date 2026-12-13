@@ -1,0 +1,24 @@
+[part]
+name = "head_side"
+size = [10, 10]
+pivot = [4, 9]                  # neck
+
+[legend]
+S = "skin"
+H = "hair"
+E = "eye"
+s = "skin"
+
+[shape]
+grid = [
+  "..HHHHHH..",
+  ".HHHHHHHH.",
+  "HHHHHHHHHH",
+  "HHHHHSSSSH",
+  "HHHHSSSSS.",
+  "HHHSSSSESS",
+  "HHSSSSSSSS",
+  ".HSSSSSSS.",
+  "..SSSSSS..",
+  "...ssss...",
+]

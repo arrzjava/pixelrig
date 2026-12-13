@@ -1,0 +1,80 @@
+# Front view with extra bones for a crest (plume, hat, hair), a cape and what each hand holds.
+
+[[bone]]
+name = "hips"
+parent = ""
+position = [24, 33]
+z = 2
+
+[[bone]]
+name = "torso"
+parent = "hips"
+position = [0, -1]
+z = 3
+
+[[bone]]
+name = "head"
+parent = "torso"
+position = [0, -10]
+z = 5
+inherits_rotation = false
+
+[[bone]]
+name = "crest"
+parent = "head"
+position = [0, -9]
+z = 6
+
+[[bone]]
+name = "cape"
+parent = "torso"
+position = [0, -9]
+z = -3
+
+[[bone]]
+name = "arm_r"
+parent = "torso"
+position = [8, -8]
+z = 8
+
+[[bone]]
+name = "forearm_r"
+parent = "arm_r"
+position = [0, 5]
+z = 7
+
+[[bone]]
+name = "weapon"
+parent = "forearm_r"
+position = [4, 4]
+z = 9
+
+[[bone]]
+name = "arm_l"
+parent = "torso"
+position = [-8, -8]
+z = -1
+
+[[bone]]
+name = "forearm_l"
+parent = "arm_l"
+position = [0, 5]
+z = -2
+
+[[bone]]
+name = "offhand"
+parent = "forearm_l"
+position = [-1, 4]
+z = 10
+
+[[bone]]
+name = "leg_r"
+parent = "hips"
+position = [3, 1]
+z = 1
+
+[[bone]]
+name = "leg_l"
+parent = "hips"
+position = [-3, 1]
+z = 0

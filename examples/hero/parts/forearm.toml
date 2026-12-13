@@ -1,0 +1,19 @@
+# Forearm and hand: rows 0 and 1 (up to the pivot) sit behind the sleeve and close the elbow.
+[part]
+name = "forearm"
+size = [3, 6]
+pivot = [1, 1]                  # elbow
+
+[legend]
+S = "skin"
+L = "leather"
+
+[shape]
+grid = [
+  "SSS",
+  "SSS",
+  "SSS",
+  "LLL",
+  "SSS",
+  ".S.",
+]

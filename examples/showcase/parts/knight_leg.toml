@@ -1,0 +1,24 @@
+[part]
+name = "knight_leg"
+size = [5, 11]
+pivot = [2, 1]
+
+[legend]
+T = "steel"
+I = "iron"
+L = "leather"
+
+[shape]
+grid = [
+  ".TTT.",
+  "TTTTT",
+  "TTTTT",
+  "IIIII",
+  "TTTTT",
+  "TTTTT",
+  "TTTTT",
+  "TTTTT",
+  "LLLLL",
+  "LLLLL",
+  "LLLLL",
+]

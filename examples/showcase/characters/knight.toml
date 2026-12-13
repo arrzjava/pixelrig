@@ -1,0 +1,19 @@
+# Full plate, plume, cape, sword and shield.
+[character]
+name = "knight"
+rig = "biped"
+
+[parts]
+hips = "knight_hips"
+torso = "knight_torso"
+head = "knight_head"
+arm_r = "knight_arm"
+forearm_r = "knight_forearm"
+arm_l = "knight_arm"
+forearm_l = "knight_forearm"
+leg_r = "knight_leg"
+leg_l = "knight_leg"
+crest = "knight_plume"
+cape = "cape"
+weapon = "sword"
+offhand = "shield"

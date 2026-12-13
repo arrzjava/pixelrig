@@ -1,0 +1,24 @@
+[part]
+name = "orc_leg"
+size = [6, 11]
+pivot = [3, 1]
+
+[legend]
+G = "green"
+I = "iron"
+L = "leather"
+
+[shape]
+grid = [
+  ".GGGG.",
+  "GGGGGG",
+  "GGGGGG",
+  ".GGGG.",
+  "LLLLLL",
+  "LLLLLL",
+  "LLLLLL",
+  "LLLLLL",
+  "IIIIII",
+  "LLLLLL",
+  "LLLLLL",
+]

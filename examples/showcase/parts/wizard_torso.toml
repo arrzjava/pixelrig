@@ -1,0 +1,26 @@
+[part]
+name = "wizard_torso"
+size = [14, 12]
+pivot = [7, 10]
+
+[legend]
+Y = "gold"
+P = "purple"
+L = "leather"
+Q = "glow"
+
+[shape]
+grid = [
+  "..PPPPYYPPPP..",
+  ".PPPPPYYPPPPP.",
+  "PPPPPPYYPPPPPP",
+  "PPPPPPYYPPPPPP",
+  ".PPPPPYYPPPPP.",
+  ".PPPPPYYPPPPP.",
+  ".PPPPPYYPPPPP.",
+  "..PPPPYYPPPP..",
+  "..PPPPYYPPPP..",
+  "..LLLLQQLLLL..",
+  "..LLLLQQLLLL..",
+  "..PPPPYYPPPP..",
+]

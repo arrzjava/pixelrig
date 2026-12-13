@@ -1,0 +1,19 @@
+[part]
+name = "knight_arm"
+size = [5, 7]
+pivot = [2, 1]
+
+[legend]
+T = "steel"
+Y = "gold"
+
+[shape]
+grid = [
+  ".TTT.",
+  "TTTTT",
+  "YTTTY",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+]

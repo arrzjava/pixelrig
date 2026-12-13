@@ -1,0 +1,25 @@
+[part]
+name = "torso_side"
+size = [6, 11]
+pivot = [3, 9]                  # waist (belt line)
+
+[legend]
+s = "skin"
+C = "cloth"
+L = "leather"
+M = "metal"
+
+[shape]
+grid = [
+  ".ssss.",
+  ".CCsC.",
+  "CCCCCC",
+  "CCCCCC",
+  "CCCCCC",
+  "CCCCCC",
+  "CCCCCC",
+  "CCCCCC",
+  "CCCCCC",
+  "LLLLML",
+  "LLLLLL",
+]

@@ -1,0 +1,19 @@
+[part]
+name = "knight_plume"
+size = [10, 7]
+pivot = [3, 6]
+
+[legend]
+Y = "gold"
+R = "red"
+
+[shape]
+grid = [
+  ".....RRRR.",
+  "...RRRRRRR",
+  "..RRRRRRRR",
+  ".RRRR..RRR",
+  ".RRR....RR",
+  "..RR......",
+  "..YY......",
+]

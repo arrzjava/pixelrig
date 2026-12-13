@@ -1,0 +1,24 @@
+[part]
+name = "shield"
+size = [11, 12]
+pivot = [5, 5]
+
+[legend]
+Y = "gold"
+R = "red"
+
+[shape]
+grid = [
+  "YYYYYYYYYYY",
+  "YRRRRYRRRRY",
+  "YRRRRYRRRRY",
+  "YRRRRYRRRRY",
+  "YYYYYYYYYYY",
+  "YRRRRYRRRRY",
+  "YRRRRYRRRRY",
+  "YRRRRYRRRRY",
+  "YRRRRYRRRRY",
+  ".YYRRYRRYY.",
+  "..YYRYRYY..",
+  "...YYYYY...",
+]

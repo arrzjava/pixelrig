@@ -1,0 +1,23 @@
+[part]
+name = "wizard_leg"
+size = [5, 11]
+pivot = [2, 1]
+
+[legend]
+P = "purple"
+L = "leather"
+
+[shape]
+grid = [
+  ".PPP.",
+  ".PPP.",
+  ".PPP.",
+  ".PPP.",
+  ".PPP.",
+  ".PPP.",
+  ".PPP.",
+  ".PPP.",
+  ".LLL.",
+  "LLLLL",
+  "LLLLL",
+]

@@ -1,0 +1,16 @@
+[character]
+name = "hero"
+rig = "humanoid"
+
+[parts]
+hips = "hips_basic"
+torso = "torso_tunic"
+head = "head"
+arm_r = "arm"
+forearm_r = "forearm"
+arm_l = "arm"
+forearm_l = "forearm_l"
+leg_r = "leg"
+leg_l = "leg"
+
+[colors]                         # swapping a material makes variants: cloth = "pants" paints the tunic like the trousers

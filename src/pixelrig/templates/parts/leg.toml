@@ -1,0 +1,22 @@
+# Leg and boot: row 0 goes 1 pixel above the pivot and is hidden behind the pelvis.
+[part]
+name = "leg"
+size = [3, 9]
+pivot = [1, 1]                  # hip
+
+[legend]
+P = "pants"
+L = "leather"
+
+[shape]
+grid = [
+  "PPP",
+  "PPP",
+  "PPP",
+  "PPP",
+  "PPP",
+  "PPP",
+  "PPP",
+  "LLL",
+  "LLL",
+]

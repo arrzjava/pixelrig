@@ -1,0 +1,18 @@
+[part]
+name = "orc_topknot"
+size = [6, 6]
+pivot = [3, 5]
+
+[legend]
+R = "red"
+K = "black"
+
+[shape]
+grid = [
+  "..KKK.",
+  ".KKKKK",
+  ".KKKKK",
+  "..KKKK",
+  "..RR..",
+  ".KKKK.",
+]

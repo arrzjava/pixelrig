@@ -1,0 +1,27 @@
+# Pointed ears, heavy brow and two tusks.
+[part]
+name = "orc_head"
+size = [16, 12]
+pivot = [8, 11]
+
+[legend]
+G = "green"
+K = "black"
+E = "eye"
+V = "ivory"
+
+[shape]
+grid = [
+  "....GGGGGGGG....",
+  "...GGGGGGGGGG...",
+  "G..GGGGGGGGGG..G",
+  "GG.GGGGGGGGGG.GG",
+  "GGGKKKKGGKKKKGGG",
+  ".GGGEEGGGGEEGGG.",
+  "..GGGGGGGGGGGG..",
+  "..GGGGKGGKGGGG..",
+  "..GVGGGGGGGGVG..",
+  "..GVKKKKKKKKVG..",
+  "...GGGGGGGGGG...",
+  "....GGGGGGGG....",
+]

@@ -1,0 +1,27 @@
+[part]
+name = "axe"
+size = [12, 14]
+pivot = [6, 11]
+
+[legend]
+I = "iron"
+R = "red"
+D = "wood"
+
+[shape]
+grid = [
+  ".....DD.....",
+  ".II..DD..II.",
+  "IIIIIDDIIIII",
+  "IIIIIDDIIIII",
+  "IIIIIDDIIIII",
+  ".II..DD..II.",
+  ".....DD.....",
+  ".....DD.....",
+  ".....DD.....",
+  ".....DD.....",
+  ".....RR.....",
+  ".....DD.....",
+  ".....DD.....",
+  ".....DD.....",
+]

@@ -1,0 +1,18 @@
+# Pointed hat, long beard, staff and spellbook.
+[character]
+name = "wizard"
+rig = "biped"
+
+[parts]
+hips = "wizard_hips"
+torso = "wizard_torso"
+head = "wizard_head"
+arm_r = "wizard_arm"
+forearm_r = "wizard_forearm"
+arm_l = "wizard_arm"
+forearm_l = "wizard_forearm"
+leg_r = "wizard_leg"
+leg_l = "wizard_leg"
+crest = "wizard_hat"
+weapon = "staff"
+offhand = "tome"

@@ -1,0 +1,20 @@
+[part]
+name = "orc_forearm"
+size = [5, 7]
+pivot = [2, 1]
+
+[legend]
+G = "green"
+Y = "gold"
+L = "leather"
+
+[shape]
+grid = [
+  ".GGG.",
+  "GGGGG",
+  "LLLLL",
+  "LYLYL",
+  "LLLLL",
+  "GGGGG",
+  ".GGG.",
+]

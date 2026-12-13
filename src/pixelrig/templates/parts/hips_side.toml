@@ -1,0 +1,16 @@
+[part]
+name = "hips_side"
+size = [6, 5]
+pivot = [3, 2]                  # middle of the waist
+
+[legend]
+P = "pants"
+
+[shape]
+grid = [
+  "PPPPPP",
+  "PPPPPP",
+  "PPPPPP",
+  "PPPPPP",
+  "PPPPPP",
+]

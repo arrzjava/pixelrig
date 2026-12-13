@@ -1,0 +1,17 @@
+[project]
+name = "My Game"
+base_size = [32, 32]
+
+[style]
+outline = "selective"          # none | black | selective (darkens the neighbouring colour)
+light = "top-left"             # light direction for automatic shading
+preview_scale = 8
+
+[palette]                       # ramps: [shadow, base, light]
+skin    = ["#a8624a", "#d9906a", "#f2c09b"]
+hair    = { ramp = ["#3b2027", "#5e3440", "#8a5060"], casts_shadow = true }
+cloth   = ["#24406b", "#3a6ea5", "#6fa0d8"]
+metal   = { ramp = ["#5c6670", "#9aa5ad", "#e3e8eb"], detail = true }
+eye     = { ramp = ["#14101a", "#14101a", "#14101a"], detail = true }
+pants   = ["#3a3328", "#5a5040", "#7d705a"]
+leather = ["#2e1f18", "#4d3425", "#7a5238"]

@@ -1,0 +1,21 @@
+[part]
+name = "tome"
+size = [7, 7]
+pivot = [3, 3]
+
+[legend]
+Y = "gold"
+L = "leather"
+Q = "glow"
+V = "ivory"
+
+[shape]
+grid = [
+  "LLLLLLL",
+  "LLLLLLL",
+  "LLLYLLV",
+  "LLYQYLV",
+  "LLLYLLV",
+  "LLLLLLV",
+  "LLLLLLL",
+]

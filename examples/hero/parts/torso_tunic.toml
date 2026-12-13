@@ -1,0 +1,26 @@
+# Tunic: the neck (lowercase s = skin locked in shadow; row 0, 6 wide, and the neckline on row 1) is behind the head, and row 10 goes 1 pixel past the pivot, over the pelvis.
+[part]
+name = "torso_tunic"
+size = [8, 11]
+pivot = [4, 9]                  # waist (belt line)
+
+[legend]
+s = "skin"
+C = "cloth"
+L = "leather"
+M = "metal"
+
+[shape]
+grid = [
+  ".ssssss.",
+  ".CCssCC.",
+  "CCCCCCCC",
+  "CCCCCCCC",
+  "CCCCCCCC",
+  "CCCCCCCC",
+  "CCCCCCCC",
+  "CCCCCCCC",
+  "CCCCCCCC",
+  "LLLMMLLL",
+  "LLLLLLLL",
+]

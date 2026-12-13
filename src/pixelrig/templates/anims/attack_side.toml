@@ -1,0 +1,37 @@
+# Overhead strike: anticipation (0 to 3, sword behind the head), impact (4 and 5, a
+# big jump with the slash trail, body forward) and recovery (6 and 7).
+
+[animation]
+name = "attack_side"
+rig = "humanoid_side"
+frames = 8
+fps = 12
+loop = false
+interpolation = "smooth"
+
+[[key]]
+frame = 0
+
+[[key]]
+frame = 2
+hold = 1
+interpolation = "step"
+bones = { torso = -12, arm_front = -235, forearm_front = -20, weapon = 165, arm_back = -30 }
+pos = { torso = [-1, 0] }
+z = { arm_front = 3, forearm_front = 3, weapon = 3 }
+
+[[key]]
+frame = 4
+interpolation = "step"
+bones = { torso = 15, arm_front = -70, forearm_front = -10, weapon = 65, arm_back = 35, leg_front = -25, leg_back = 20 }
+pos = { torso = [1, 1] }
+swap = { weapon = "slash_side" }
+
+[[key]]
+frame = 5
+hold = 1
+bones = { torso = 15, arm_front = -55, forearm_front = -5, weapon = 80, arm_back = 35, leg_front = -25, leg_back = 20 }
+pos = { torso = [1, 1] }
+
+[[key]]
+frame = 7

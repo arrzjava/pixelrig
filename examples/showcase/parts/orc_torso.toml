@@ -1,0 +1,26 @@
+[part]
+name = "orc_torso"
+size = [16, 12]
+pivot = [8, 10]
+
+[legend]
+G = "green"
+K = "black"
+L = "leather"
+V = "ivory"
+
+[shape]
+grid = [
+  "GGGGGGGGGGGGGGGG",
+  "LLGGGGGGGGGGGGGG",
+  "GLLGGGGGGGGGGGGG",
+  "GGLLGGGGKGGGGGGG",
+  ".GGLLGGGKGGGGGG.",
+  ".GGGLLGGKGGGGGG.",
+  "..GGGLLGKGGGGG..",
+  "..GGGGLLGGGGGG..",
+  "..GGGGGLLGGGGG..",
+  "..LLLLLVVLLLLL..",
+  "..LLLLLVVLLLLL..",
+  "...GGGGGGGGGG...",
+]

@@ -1,0 +1,32 @@
+[project]
+name = "pixelrig"
+version = "0.1.0"
+description = "CLI + MCP tool for AIs to create consistent pixel art and animations."
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "mcp>=1.2,<2",
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "typer>=0.12",
+]
+
+[project.scripts]
+pixelrig = "pixelrig.cli:app"
+pixelrig-mcp = "pixelrig.mcp_server:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pixelrig"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,26 @@
+# Side-view walk, 8-frame loop: contact (0 and 4) with the legs apart and passing (2 and 6)
+# with the body 1 pixel higher. The arms swing opposite to the legs.
+
+[animation]
+name = "walk_side"
+rig = "humanoid_side"
+frames = 8
+fps = 10
+loop = true
+interpolation = "linear"
+
+[[key]]
+frame = 0
+bones = { leg_front = -35, leg_back = 35, arm_front = 30, arm_back = -30 }
+
+[[key]]
+frame = 2
+pos = { torso = [0, -1], leg_back = [0, -1] }
+
+[[key]]
+frame = 4
+bones = { leg_front = 35, leg_back = -35, arm_front = -30, arm_back = 30 }
+
+[[key]]
+frame = 6
+pos = { torso = [0, -1], leg_front = [0, -1] }

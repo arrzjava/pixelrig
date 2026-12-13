@@ -1,0 +1,23 @@
+[part]
+name = "wizard_hat"
+size = [16, 11]
+pivot = [8, 9]
+
+[legend]
+Y = "gold"
+P = "purple"
+
+[shape]
+grid = [
+  "........PP......",
+  ".......PPPP.....",
+  ".......PPPP.....",
+  "......PPPPPP....",
+  "......PPYPPP....",
+  ".....PPYYYPP....",
+  ".....PPPYPPPP...",
+  "....PPPPPPPPP...",
+  "....YYYYYYYYY...",
+  "PPPPPPPPPPPPPPPP",
+  ".PPPPPPPPPPPPPP.",
+]

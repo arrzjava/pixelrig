@@ -1,0 +1,35 @@
+# Overhead strike: anticipation (arm up), impact (weapon down and out), recovery.
+[animation]
+name = "attack"
+frames = 8
+fps = 10
+loop = false
+interpolation = "step"
+
+[[key]]
+frame = 0
+
+[[key]]
+frame = 1
+bones = { arm_r = -70, weapon = 50 }
+pos = { torso = [0, -1] }
+
+[[key]]
+frame = 2
+hold = 1
+bones = { arm_r = -140, weapon = 115 }
+pos = { torso = [-1, -1] }
+
+[[key]]
+frame = 4
+bones = { arm_r = -145, weapon = 165 }
+pos = { torso = [0, 0] }
+
+[[key]]
+frame = 5
+hold = 1
+bones = { arm_r = 5, weapon = 160 }
+pos = { torso = [0, 1] }
+
+[[key]]
+frame = 7

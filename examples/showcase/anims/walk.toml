@@ -1,0 +1,23 @@
+# Front-view walk: the stepping leg lifts, the body bobs and the opposite hand lifts.
+[animation]
+name = "walk"
+frames = 6
+fps = 10
+loop = true
+interpolation = "smooth"
+
+[[key]]
+frame = 0
+
+[[key]]
+frame = 1
+hold = 1
+pos = { torso = [0, -1], leg_r = [0, -2], arm_l = [0, -1] }
+
+[[key]]
+frame = 3
+
+[[key]]
+frame = 4
+hold = 1
+pos = { torso = [0, -1], leg_l = [0, -2], arm_r = [0, -1] }

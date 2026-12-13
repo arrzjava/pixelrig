@@ -1,0 +1,17 @@
+# Pelvis: 2 rows above the pivot are hidden behind the torso and close the waist joint.
+[part]
+name = "hips_basic"
+size = [8, 5]
+pivot = [4, 2]                  # middle of the waist
+
+[legend]
+P = "pants"
+
+[shape]
+grid = [
+  "PPPPPPPP",
+  "PPPPPPPP",
+  "PPPPPPPP",
+  "PPPPPPPP",
+  "PPPP.PPP",
+]

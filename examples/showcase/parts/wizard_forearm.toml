@@ -1,0 +1,20 @@
+[part]
+name = "wizard_forearm"
+size = [5, 7]
+pivot = [2, 1]
+
+[legend]
+S = "skin"
+Y = "gold"
+P = "purple"
+
+[shape]
+grid = [
+  "PPPPP",
+  "PPPPP",
+  "PPPPP",
+  "PPPPP",
+  "YYYYY",
+  ".SSS.",
+  ".SSS.",
+]

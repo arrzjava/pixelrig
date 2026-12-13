@@ -1,0 +1,20 @@
+# Left forearm and hand. The arm is behind the torso and only the first two columns show,
+# so the hand sticks out 1 pixel, in 2-pixel strips (no stray pixel).
+[part]
+name = "forearm_l"
+size = [4, 6]
+pivot = [2, 1]                  # elbow
+
+[legend]
+S = "skin"
+L = "leather"
+
+[shape]
+grid = [
+  ".SSS",
+  ".SSS",
+  "SSSS",
+  "LLLL",
+  "SSSS",
+  "..S.",
+]

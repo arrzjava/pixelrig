@@ -1,0 +1,60 @@
+# Humanoid skeleton. The root has an absolute position in the frame; the other bones have
+# a position relative to the parent's pivot. Positive angle = clockwise on screen
+# (leans the body to the right). Higher z draws on top; negative z is behind the body
+# and the part comes out one tone darker (legs use z >= 0 so they are not darkened).
+# inherits_rotation = false: the bone follows the parent's position but not its angle (default: true).
+
+[[bone]]
+name = "hips"
+parent = ""
+position = [16, 22]
+z = 2
+
+[[bone]]
+name = "torso"
+parent = "hips"
+position = [0, -1]
+z = 3
+
+[[bone]]
+name = "head"
+parent = "torso"
+position = [0, -8]
+z = 5
+inherits_rotation = false          # follows the neck but does not turn with the torso (a tilted head is an alternative part)
+
+[[bone]]
+name = "arm_r"
+parent = "torso"
+position = [3, -7]
+z = 6
+
+[[bone]]
+name = "forearm_r"
+parent = "arm_r"
+position = [0, 4]
+z = 4
+
+[[bone]]
+name = "arm_l"
+parent = "torso"
+position = [-4, -7]
+z = -1
+
+[[bone]]
+name = "forearm_l"
+parent = "arm_l"
+position = [0, 4]
+z = -2
+
+[[bone]]
+name = "leg_r"
+parent = "hips"
+position = [2, 1]
+z = 1
+
+[[bone]]
+name = "leg_l"
+parent = "hips"
+position = [-2, 1]
+z = 0

@@ -1,0 +1,24 @@
+# 1-pixel breathing, side view: the torso rises and the head rises one frame later.
+
+[animation]
+name = "idle_side"
+rig = "humanoid_side"
+frames = 4
+fps = 4
+loop = true
+interpolation = "step"
+
+[[key]]
+frame = 0
+
+[[key]]
+frame = 1
+pos = { torso = [0, -1], head = [0, 1] }
+
+[[key]]
+frame = 2
+pos = { torso = [0, -1] }
+
+[[key]]
+frame = 3
+pos = { head = [0, -1] }

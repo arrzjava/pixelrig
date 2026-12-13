@@ -1,0 +1,21 @@
+[part]
+name = "leg_side"
+size = [4, 9]
+pivot = [1, 1]                  # hip; the foot points right
+
+[legend]
+P = "pants"
+L = "leather"
+
+[shape]
+grid = [
+  "PPP.",
+  "PPP.",
+  "PPP.",
+  "PPP.",
+  "PPP.",
+  "PPP.",
+  "PPP.",
+  "LLL.",
+  "LLLL",
+]

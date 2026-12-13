@@ -1,0 +1,29 @@
+[part]
+name = "staff"
+size = [7, 16]
+pivot = [2, 10]
+
+[legend]
+Y = "gold"
+D = "wood"
+Q = "glow"
+
+[shape]
+grid = [
+  "..QQQ..",
+  ".QQQQQ.",
+  "DQQQQQD",
+  "DDQQQDD",
+  ".DDDDD.",
+  "..DDD..",
+  "..DD...",
+  "..DD...",
+  "..YY...",
+  "..DD...",
+  "..DD...",
+  "..DD...",
+  "..DD...",
+  "..DD...",
+  "..DD...",
+  "..DD...",
+]

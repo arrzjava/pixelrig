@@ -1,0 +1,3 @@
+[character]
+name = "hero_left"
+mirror_of = "hero_side"

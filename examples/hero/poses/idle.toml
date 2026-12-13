@@ -1,0 +1,6 @@
+# Base pose: every bone at 0 degrees. List only the bones that differ from zero,
+# for example: arm_r = 8
+[pose]
+name = "idle"
+
+[bones]

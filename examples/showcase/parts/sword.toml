@@ -1,0 +1,27 @@
+[part]
+name = "sword"
+size = [5, 14]
+pivot = [2, 11]
+
+[legend]
+T = "steel"
+Y = "gold"
+L = "leather"
+
+[shape]
+grid = [
+  "..T..",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+  ".TTT.",
+  "YYYYY",
+  ".LLL.",
+  ".LLL.",
+  ".YYY.",
+]

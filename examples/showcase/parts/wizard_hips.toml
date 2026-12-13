@@ -1,0 +1,22 @@
+# Robe skirt: covers most of the legs.
+[part]
+name = "wizard_hips"
+size = [14, 9]
+pivot = [7, 1]
+
+[legend]
+Y = "gold"
+P = "purple"
+
+[shape]
+grid = [
+  "..PPPPYYPPPP..",
+  "..PPPPYYPPPP..",
+  ".PPPPPYYPPPPP.",
+  ".PPPPPYYPPPPP.",
+  ".PPPPPYYPPPPP.",
+  "PPPPPPYYPPPPPP",
+  "PPPPPPYYPPPPPP",
+  "PPPPPPYYPPPPPP",
+  "YYYYYYYYYYYYYY",
+]

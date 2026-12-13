@@ -1,0 +1,28 @@
+[part]
+name = "cape"
+size = [16, 16]
+pivot = [8, 1]
+
+[legend]
+Y = "gold"
+R = "red"
+
+[shape]
+grid = [
+  "...RRRRRRRRRR...",
+  "..RRRRRRRRRRRR..",
+  "..RRRRRRRRRRRR..",
+  ".RRRRRRRRRRRRRR.",
+  ".RRRRRRRRRRRRRR.",
+  ".RRRRRRRRRRRRRR.",
+  ".RRRRRRRRRRRRRR.",
+  "RRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRR",
+  "RRRRRRRRRRRRRRRR",
+  "YYYYYYYYYYYYYYYY",
+]

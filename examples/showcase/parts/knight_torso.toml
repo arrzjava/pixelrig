@@ -1,0 +1,26 @@
+[part]
+name = "knight_torso"
+size = [14, 12]
+pivot = [7, 10]
+
+[legend]
+T = "steel"
+Y = "gold"
+R = "red"
+L = "leather"
+
+[shape]
+grid = [
+  ".TTTTTTTTTTTT.",
+  "TTTTRRRRRRTTTT",
+  "TTTRRRRRRRRTTT",
+  "TTTRRRYYRRRTTT",
+  "TTTRRYYYYRRTTT",
+  ".TTRRRYYRRRTT.",
+  ".TTRRRYYRRRTT.",
+  ".TTRRRRRRRRTT.",
+  "..TRRRRRRRRT..",
+  "..LLLLYYLLLL..",
+  "..LLLLYYLLLL..",
+  "..TTRRRRRRTT..",
+]

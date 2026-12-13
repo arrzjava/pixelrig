@@ -1,0 +1,18 @@
+[part]
+name = "orc_hips"
+size = [12, 6]
+pivot = [6, 1]
+
+[legend]
+R = "red"
+L = "leather"
+
+[shape]
+grid = [
+  "LLLLLLLLLLLL",
+  "LLLLLLLLLLLL",
+  "LL.LLLLLL.LL",
+  "...LLRRLL...",
+  "....RRRR....",
+  ".....RR.....",
+]

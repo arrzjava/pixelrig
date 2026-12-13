@@ -1,0 +1,20 @@
+[part]
+name = "orc_arm"
+size = [7, 7]
+pivot = [3, 1]
+
+[legend]
+G = "green"
+I = "iron"
+V = "ivory"
+
+[shape]
+grid = [
+  ".IIIII.",
+  "IIIIIII",
+  "IVIIIVI",
+  ".GGGGG.",
+  ".GGGGG.",
+  ".GGGGG.",
+  "..GGG..",
+]

@@ -1,0 +1,23 @@
+[part]
+name = "slash_side"
+size = [6, 11]
+pivot = [0, 9]                  # grip: the arc of the strike, only on the impact frame
+
+[legend]
+L = "leather"
+M = "metal"
+
+[shape]
+grid = [
+  "MM....",
+  "MMM...",
+  ".MMM..",
+  "..MMM.",
+  "...MMM",
+  "...MMM",
+  "...MMM",
+  "..MMM.",
+  ".MMM..",
+  "LMM...",
+  "MM....",
+]

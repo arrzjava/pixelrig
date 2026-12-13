@@ -1,0 +1,27 @@
+# Closed helm with a gold crest and two glowing eyes behind the visor.
+[part]
+name = "knight_head"
+size = [12, 12]
+pivot = [6, 11]
+
+[legend]
+T = "steel"
+I = "iron"
+Y = "gold"
+Q = "glow"
+
+[shape]
+grid = [
+  "..TTTTTTTT..",
+  ".TTTTYYTTTT.",
+  "TTTTTYYTTTTT",
+  "TTTTTYYTTTTT",
+  "TTTTTYYTTTTT",
+  "TIIIIIIIIIIT",
+  "TIIQIIIIQIIT",
+  "TTTTTIITTTTT",
+  "TTITTIITTITT",
+  "TTITTIITTITT",
+  ".TTTTIITTTT.",
+  "..IIIIIIII..",
+]

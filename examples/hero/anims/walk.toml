@@ -1,0 +1,28 @@
+# Front-view walk, 6-frame loop: two steps per cycle. Almost everything is offset:
+# the stepping leg rises 1 pixel, the body (torso, head and arms) rises 1 pixel on the
+# passing frames, and the opposite arm rises 1 more. Frames 0 and 3 are contact (body low).
+# The keys on frames 1 and 4 hold for 1 extra frame (frames 2 and 5).
+
+[animation]
+name = "walk"
+rig = "humanoid"
+frames = 6
+fps = 10
+loop = true
+interpolation = "smooth"
+
+[[key]]
+frame = 0
+
+[[key]]
+frame = 1
+hold = 1
+pos = { torso = [0, -1], leg_r = [0, -1], arm_l = [0, -1] }
+
+[[key]]
+frame = 3
+
+[[key]]
+frame = 4
+hold = 1
+pos = { torso = [0, -1], leg_l = [0, -1], arm_r = [0, -1] }

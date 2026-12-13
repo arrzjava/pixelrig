@@ -1,0 +1,18 @@
+[part]
+name = "wizard_arm"
+size = [5, 7]
+pivot = [2, 1]
+
+[legend]
+P = "purple"
+
+[shape]
+grid = [
+  ".PPP.",
+  "PPPPP",
+  "PPPPP",
+  "PPPPP",
+  "PPPPP",
+  "PPPPP",
+  "PPPPP",
+]

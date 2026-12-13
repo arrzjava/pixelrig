@@ -1,0 +1,14 @@
+{
+  "character": "hero",
+  "animation": "walk",
+  "spritesheet": "hero_walk.png",
+  "frame_size": [
+    32,
+    32
+  ],
+  "frames": 6,
+  "columns": 6,
+  "rows": 1,
+  "fps": 10.0,
+  "loop": true
+}

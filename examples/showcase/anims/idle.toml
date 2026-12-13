@@ -1,0 +1,22 @@
+# Breathing: the torso rises, the head and the hands follow one frame later.
+[animation]
+name = "idle"
+frames = 4
+fps = 5
+loop = true
+interpolation = "step"
+
+[[key]]
+frame = 0
+
+[[key]]
+frame = 1
+pos = { torso = [0, -1], head = [0, 1] }
+
+[[key]]
+frame = 2
+pos = { torso = [0, -1], forearm_r = [0, 0] }
+
+[[key]]
+frame = 3
+pos = { head = [0, -1] }

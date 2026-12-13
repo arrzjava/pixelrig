@@ -1,0 +1,26 @@
+# 1-pixel breathing, front view. The torso rises and the head rises one frame later (drag),
+# so the cycle is torso 0,-1,-1,0 and head 0,0,-1,-1 (the head is a child of the torso, so its
+# offset compensates the parent's). The last frame differs from the first: no duplicate frame at the seam.
+
+[animation]
+name = "idle"
+rig = "humanoid"
+frames = 4
+fps = 4
+loop = true
+interpolation = "step"
+
+[[key]]
+frame = 0
+
+[[key]]
+frame = 1
+pos = { torso = [0, -1], head = [0, 1] }
+
+[[key]]
+frame = 2
+pos = { torso = [0, -1] }
+
+[[key]]
+frame = 3
+pos = { head = [0, -1] }
